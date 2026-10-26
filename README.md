@@ -6,7 +6,7 @@ I run [APIbase.pro](https://apibase.pro), an MCP and REST gateway where AI agent
 
 | Project | What it is | Links |
 |---|---|---|
-| **APIbase** | MCP + REST gateway: 1,400+ paid API tools from 400+ providers in 25 categories, one endpoint `https://apibase.pro/mcp`. Failed calls are not billed. | [site](https://apibase.pro) · [repo](https://github.com/whiteknightonhorse/APIbase) |
+| **APIbase** | MCP + REST gateway: paid API tools for AI agents behind one endpoint `https://apibase.pro/mcp` (live count: [llms.txt](https://apibase.pro/llms.txt)). Pay per call in USDC via x402 or MPP. | [site](https://apibase.pro) · [repo](https://github.com/whiteknightonhorse/APIbase) |
 | **Integrator** (part of APIbase) | Agent checkout for online shops. One "Buy with your AI agent" link on a product page; the agent gets a fixed quote and pays the shop's wallet directly. APIbase never holds funds. | [apibase.pro/integrator](https://apibase.pro/integrator) |
 | **MCP Protocol Tester** | Open-source test suite for paid MCP servers: discovery, x402 and MPP payment flows, replay and double-spend protection, payment-bypass attempts. | [repo](https://github.com/whiteknightonhorse/mcp-protocol-tester) |
 | **Provek** | Measures how much of a company runs without a human in the loop, per business operation, with the evidence behind every number. Public registry of tested projects. | [provek.dev](https://provek.dev) · [repo](https://github.com/whiteknightonhorse/provek) · [method](https://github.com/whiteknightonhorse/provek-method) |
