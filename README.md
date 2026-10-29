@@ -35,6 +35,7 @@ All posts: [dev.to/whiteknightonhorse](https://dev.to/whiteknightonhorse)
 
 | Project | What | Status |
 |---|---|---|
+| [x402-foundation/x402 #3914](https://github.com/x402-foundation/x402/issues/3914#issuecomment-6432615280) | zod 4 support: found the zod 3 forms left in `@x402/core` (`Any`, `OptionalAny` built with single-argument `z.record`) and proposed the two-argument `z.record(z.string(), z.unknown())`. The same lines shipped in [#3983](https://github.com/x402-foundation/x402/pull/3983) / `@x402/core` 2.29.0 | Fixed 2026-10-28 |
 | [x402-foundation/x402](https://github.com/x402-foundation/x402/issues/1759) | Feedback: agent onboarding complexity | Open |
 | [jaw9c/awesome-remote-mcp-servers](https://github.com/jaw9c/awesome-remote-mcp-servers/pull/157) | Add APIbase remote MCP server | Open |
 | [Rodert/awesome-mcp](https://github.com/Rodert/awesome-mcp/pull/4) | Add APIbase gateway | Open |
